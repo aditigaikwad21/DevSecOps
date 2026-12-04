@@ -1,4 +1,4 @@
-# Print squares of numbers 1 through 5
+# Print squares of numbers 1 through 5 --- code
 for i in range(1, 6):
     print(f"{i} squared is {i ** 2}")
 
