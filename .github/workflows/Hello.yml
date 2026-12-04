@@ -1,7 +1,10 @@
-#workflow
+name: Hello
 
-#jobs
+on: workflow_dispatch
 
-#steps
-
-#Actions
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Say hello"
+        run: echo "Hello GitHub Actions"
