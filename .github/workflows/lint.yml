@@ -11,6 +11,11 @@ jobs:
    steps:
      - name: Clone the repo automatically in runner
        uses: actions/checkout@v7
+
+     - name: Set up Python
+       uses: actions/setup-python@v7
+       with:
+          python-version: '3.13'
   
      - name: Install Linten
        run: pip install ruff
@@ -18,9 +23,5 @@ jobs:
      - name: Run Linten
        run: ruff check .
 
-     - name: Set up Python
-      uses: actions/setup-python@v7
-      with:
-        python-version: '3.13'
-        cache: 'pip'
+     
     
