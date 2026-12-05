@@ -3,7 +3,7 @@ for i in range(1, 7):
     print(f"{i} squared is {i ** 2}")
 
 # Countdown using a while loop
-count = 3
+count = 4
 while count > 0:
     print(count)
     count -= 1
